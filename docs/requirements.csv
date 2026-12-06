@@ -1,1 +1,32 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Switch between all three languages on every page,high,1
+US-01,US,FR-01,As a visitor I want to read the portfolio in my language,high,1
+AC-01,AC,US-01,"Given a portfolio page, When I choose KK, RU or EN, Then I see the equivalent page and its language declaration",high,1
+FR-02,FR,,Read a short introduction and education history,high,1
+US-02,US,FR-02,As a visitor I want to understand the student’s education,high,1
+AC-02,AC,US-02,"Given the home page, When I open Education, Then I see the institution, area of study and high school",high,1
+FR-03,FR,,Read selected coursework and project descriptions,high,1
+US-03,US,FR-03,As a visitor I want to see what the student has practiced,high,1
+AC-03,AC,US-03,"Given the portfolio, When I open Coursework and Projects, Then I can read both sections",high,1
+FR-04,FR,,Read activities and future plans,high,1
+US-04,US,FR-04,As a visitor I want to learn what the student does outside class and wants to study,high,1
+AC-04,AC,US-04,"Given the portfolio, When I open Activities and Plans, Then both sections have localized content",high,1
+FR-05,FR,,Find a professional contact route and a privacy notice,high,1
+US-05,US,FR-05,As a visitor I want to know how to reach the student,high,1
+AC-05,AC,US-05,"Given the portfolio, When I open Contact, Then I see the contact route and privacy notice",high,1
+FR-06,FR,,Navigate by page section,high,1
+US-06,US,FR-06,As a visitor I want to move directly to a topic,high,1
+AC-06,AC,US-06,"Given the navigation, When I select an item, Then the matching section is reached",high,1
+FR-07,FR,,Turn the selected language into page metadata,high,2
+US-07,US,FR-07,As a visitor I want to have assistive software identify my language,high,2
+AC-07,AC,US-07,"Given a localized page, When I inspect the document, Then the title and language attribute match the page",high,2
+FR-08,FR,,Keep the section after switching languages,high,2
+US-08,US,FR-08,As a visitor I want to continue reading the same topic,high,2
+AC-08,AC,US-08,"Given a page opened at a section, When I choose another language, Then the equivalent section remains selected",high,2
+NFR-01,NFR,,Fit a 375 px wide viewport with no horizontal scrolling,high,2
+NFR-02,NFR,,Use the same clear section order in every language,high,2
+NFR-03,NFR,,"Provide keyboard controls, visible focus and a skip link",high,2
+NFR-04,NFR,,Keep private details and tracking out of the website,high,2
+NFR-05,NFR,,Use HTTPS for the public site and avoid third-party scripts and secrets,high,2
+NFR-06,NFR,,Keep first-load assets lightweight and serve localized HTML without JavaScript,high,2
+NFR-07,NFR,,Keep translations in one UTF-8 source and regenerate the pages reproducibly,high,2

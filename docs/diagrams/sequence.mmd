@@ -1,0 +1,8 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as Current portfolio page
+    participant Host as Static host
+    Visitor->>Page: Select another language
+    Page->>Host: Request target language page
+    Host-->>Visitor: Return localized HTML
+    Note over Visitor: Browser restores the section anchor when present
