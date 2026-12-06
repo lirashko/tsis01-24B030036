@@ -1,3 +1,3 @@
-Repository URL: Pending publication to GitHub
+Repository URL: https://github.com/lirashko/tsis01-24B030036
 Vibe coding platform: ChatGPT (Codex)
-Vibe project URL: No public AI workspace URL is currently available.
+Vibe project URL: No public AI workspace URL is available.

@@ -1,4 +1,4 @@
 URL: https://erkin-lira-portfolio.freedev.app/
-Commit: v1.0 (final GitHub tag pending)
+Commit: v1.0
 Test credentials: not required
 Known limitations: Independent peer test and additional browser coverage remain pending.

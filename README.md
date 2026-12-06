@@ -7,6 +7,6 @@ Run `python3 build/site.py` after editing translations in `build/content.json` o
 - `src/` contains the deployable pages, stylesheet and language switch enhancement.
 - `build/` contains the translation data and page generator.
 - `docs/` contains requirements, design, traceability and evidence.
-- `ai/` and `submission/` follow the course template. The release package is pending.
+- `ai/` and `submission/` follow the course template. The website is live at https://erkin-lira-portfolio.freedev.app/.
 
 Public URLs, external user testing, teacher checkpoints and launch evidence must be recorded from actual events.
