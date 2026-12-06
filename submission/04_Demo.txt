@@ -1,4 +1,4 @@
-URL: Pending InfinityFree HTTPS deployment
-Commit: v1.0 (final release pending)
+URL: https://erkin-lira-portfolio.freedev.app/
+Commit: v1.0 (final GitHub tag pending)
 Test credentials: not required
-Known limitations: Independent peer testing, public HTTPS verification and launch evidence remain pending.
+Known limitations: Independent peer test and additional browser coverage remain pending.

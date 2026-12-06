@@ -2,7 +2,7 @@
   "student_id": "24B030036",
   "full_name": "Erkin Lira",
   "group": "Tue, 16 - 19",
-  "site_url": "https://",
+  "site_url": "https://erkin-lira-portfolio.freedev.app/",
   "repo_url": "https://github.com/",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT (Codex)",
@@ -14,8 +14,8 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Public HTTPS deployment and repository publication are pending.",
-    "Independent peer testing and hosted verification are pending.",
+    "GitHub publication and coursework submission are pending.",
+    "Independent peer testing and additional browser coverage are pending.",
     "Teams contact requires access to the course space."
   ]
 }

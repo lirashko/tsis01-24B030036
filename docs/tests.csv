@@ -35,3 +35,6 @@ T-33,AC-08,language anchor,Switch to en while on Projects,Projects fragment is p
 T-34,AC-06,browser navigation,Activate each navigation link,All six links change the fragment,All six links change the fragment,PASS,2026-12-06,docs/evidence/browser-results.json,
 T-35,,browser stylesheet,Read computed introductory accent,The pink hero stylesheet is applied,The pink hero stylesheet is applied,PASS,2026-12-06,docs/evidence/browser-results.json,
 T-36,,error handling,Request an invalid page from the preview server,A missing page returns 404,A missing page returns 404,PASS,2026-12-06,docs/evidence/browser-results.json,
+T-37,AC-08,hosted browser,Switch to kk on the hosted Projects section,"HTTPS, matching language, eight sections, pink theme and Projects fragment",All checks matched the live page,PASS,2026-12-06,docs/evidence/live-browser-results.json,
+T-38,AC-08,hosted browser,Switch to ru on the hosted Projects section,"HTTPS, matching language, eight sections, pink theme and Projects fragment",All checks matched the live page,PASS,2026-12-06,docs/evidence/live-browser-results.json,
+T-39,AC-08,hosted browser,Switch to en on the hosted Projects section,"HTTPS, matching language, eight sections, pink theme and Projects fragment",All checks matched the live page,PASS,2026-12-06,docs/evidence/live-browser-results.json,

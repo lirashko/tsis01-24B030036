@@ -1,5 +1,7 @@
 # Deployment
 
-The deployable files are in src/. Upload the contents of that folder to the InfinityFree document root. Verify the public subdomain over HTTPS, repeat desktop and mobile checks, then record the date, screenshots and public URL. Commit the completed submission metadata before tagging the release v1.0.
+The portfolio was deployed to InfinityFree on 6 December 2026. The canonical URL is https://erkin-lira-portfolio.freedev.app/. The project files were written individually to the hosting account’s htdocs directory after the archive selector failed to attach the ZIP.
 
-Public deployment, hosted verification, repository publication and release tagging are pending.
+The public homepage loaded over HTTPS in Chrome. In the public browser, selecting Kazakh, Russian and English in sequence from Projects preserved the fragment. Every target page displayed eight content sections and the pink theme. The screenshot and results appear in docs/evidence/live-homepage.jpg and docs/evidence/live-browser-results.json.
+
+Publishing the repository, recording the final v1.0 tag and submitting the Microsoft Form are pending.

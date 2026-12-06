@@ -1,0 +1,26 @@
+[
+  {
+    "anchor": "#projects",
+    "hero": "rgb(121, 25, 71)",
+    "lang": "kk",
+    "protocol": "https:",
+    "sections": 8,
+    "title": "Erkin Lira | Бағдарламалық жасақтама әзірлеу портфолиосы"
+  },
+  {
+    "anchor": "#projects",
+    "hero": "rgb(121, 25, 71)",
+    "lang": "ru",
+    "protocol": "https:",
+    "sections": 8,
+    "title": "Erkin Lira | Портфолио по разработке ПО"
+  },
+  {
+    "anchor": "#projects",
+    "hero": "rgb(121, 25, 71)",
+    "lang": "en",
+    "protocol": "https:",
+    "sections": 8,
+    "title": "Erkin Lira | Software Development Portfolio"
+  }
+]
