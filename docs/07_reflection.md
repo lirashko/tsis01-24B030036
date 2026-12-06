@@ -1,10 +1,13 @@
-# Reflection (400-600 words)
+# Reflection for student review
 
-## From first prompt to launch
+The starting point was a personal portfolio for a software engineering class. The brief asked for more than an introduction page. It required three languages, testing, and enough evidence for somebody else to follow the decisions from requirements through deployment. The first plan turned those broad instructions into small tasks. Education, coursework, projects, activities and future plans each needed a clear place on the page. Keeping the same order in every language made the contents easier to compare during testing.
 
-## What I verified
+The technical decision that shaped the site most was building three static HTML documents from one template and one translation file. That gives every language its own title and document language from the beginning of the page. It also means that replacing a paragraph or adjusting a shared section should be done in the source, followed by regenerating the HTML. The language buttons work as standard form controls. A short script only adds the section fragment to the destination when the visitor has already navigated to part of the page. That small behavior matters when comparing a section across languages.
 
-## Remaining limitations
+The first visual version used green with a light neutral background. The next version used a light pink background and a darker berry color for the introduction. The theme was changed in the shared stylesheet and in the browser theme metadata. The updated text and background pairs were checked for contrast. Keeping one stylesheet meant the change could be made consistently without copying CSS into separate language directories.
 
-## Next improvement
+There was an important difference between the initial checks and the later browser checks. Static assertions verified page structure, required markers, internal links and metadata. They could not show what actually happened when a form button was clicked or whether a narrow window overflowed. The browser checks exercised the language controls and inspected the resulting pages at 375 pixels. The independent peer test and checks against the public host remain outstanding in this draft. Neither can be inferred from the local preview.
 
+Privacy also affected the content. The site includes the educational information that was approved for the portfolio, with a course Teams route for contact. A public contact form would add data collection and a server feature that the brief did not require. The site also avoids external scripts and keeps the school submission metadata outside the deployed source directory.
+
+The next improvement would be to give one project a short case study with a screen recording and a simple explanation of what changed between iterations. That would make the coursework easier to evaluate. Before a release, the more immediate work is to check the translated copy, have another person try the mobile version, test the hosted URL over HTTPS and record the exact Git revision used in the submission.

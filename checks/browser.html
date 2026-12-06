@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><title>Portfolio verification</title>
+<h1>Browser verification</h1><pre id="results">Running</pre>
+<iframe width="375" height="650" title="Mobile layout" style="border:0"></iframe>
+<script>
+const frame = document.querySelector('iframe');
+const results = [];
+function verify(id, ac, category, steps, expected, observed) {
+  results.push({id, ac, category, steps, expected, observed: String(observed), result: observed ? 'PASS' : 'FAIL'});
+}
+async function load(path) {
+  await new Promise(resolve => {
+    frame.addEventListener('load', resolve, {once:true});
+    frame.src = path;
+  });
+  return frame.contentDocument;
+}
+async function switchTo(doc, locale) {
+  await new Promise(resolve => {
+    frame.addEventListener('load', resolve, {once:true});
+    doc.querySelector('[data-testid="lang-'+locale+'"]').click();
+  });
+  return frame.contentDocument;
+}
+async function run() {
+  let doc = await load('/index.html#projects');
+  for (const [i,lang] of ['kk','ru','en'].entries()) {
+    doc = await switchTo(doc,lang);
+    verify('T-'+(25+i), 'AC-01','browser language','Activate the '+lang+' language button','Document language and eight sections match',doc.documentElement.lang===lang && doc.querySelectorAll('[data-section]').length===8);
+    verify('T-'+(28+i), '','mobile layout','Measure scrolling width at 375 CSS pixels for '+lang,'Viewport is 375 px with no horizontal overflow',doc.defaultView.innerWidth===375 && doc.documentElement.scrollWidth===doc.documentElement.clientWidth);
+    verify('T-'+(31+i), 'AC-08','language anchor','Switch to '+lang+' while on Projects','Projects fragment is preserved',doc.location.hash==='#projects');
+  }
+  let anchors=Array.from(doc.querySelectorAll('nav a'));
+  verify('T-34','AC-06','browser navigation','Activate each navigation link','All six links change the fragment',anchors.length===6 && anchors.every(a=>{a.click();return doc.location.hash===a.hash;}));
+  verify('T-35','','browser stylesheet','Read computed introductory accent','The pink hero stylesheet is applied',doc.defaultView.getComputedStyle(doc.querySelector('#intro')).backgroundColor==='rgb(121, 25, 71)');
+  const invalid=await fetch('/missing-coursework-test.html');
+  verify('T-36','','error handling','Request an invalid page from the preview server','A missing page returns 404',invalid.status===404);
+  document.querySelector('#results').textContent=JSON.stringify(results,null,2);
+}
+run().catch(error=>{document.querySelector('#results').textContent=String(error);});
+</script>

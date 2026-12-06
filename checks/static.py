@@ -72,10 +72,17 @@ for language, page in pages.items():
          and page.xpath('//a[@class="skip"]/@href') == ['#content']
          and bool(page.xpath('//main[@id="content"][@tabindex="-1"]')))
 
-with (ROOT / "docs/tests.csv").open("w", encoding="utf-8", newline="") as output:
+test_path = ROOT / "docs/tests.csv"
+browser_checks = []
+if test_path.exists():
+    with test_path.open(encoding="utf-8", newline="") as previous:
+        browser_checks = [row for row in list(csv.reader(previous))[1:]
+                          if "docs/evidence/browser-results.json" in row]
+with test_path.open("w", encoding="utf-8", newline="") as output:
     writer = csv.writer(output)
     writer.writerow(("test_id", "ac_id", "category", "steps", "expected", "actual",
                      "result", "date", "evidence", "fix"))
     writer.writerows(results)
+    writer.writerows(browser_checks)
 print(f"{sum(row[6] == 'PASS' for row in results)} of {len(results)} static checks passed")
 assert all(row[6] == "PASS" for row in results)

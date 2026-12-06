@@ -1,0 +1,110 @@
+[
+  {
+    "id": "T-25",
+    "ac": "AC-01",
+    "category": "browser language",
+    "steps": "Activate the kk language button",
+    "expected": "Document language and eight sections match",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-28",
+    "ac": "",
+    "category": "mobile layout",
+    "steps": "Measure scrolling width at 375 CSS pixels for kk",
+    "expected": "Viewport is 375 px with no horizontal overflow",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-31",
+    "ac": "AC-08",
+    "category": "language anchor",
+    "steps": "Switch to kk while on Projects",
+    "expected": "Projects fragment is preserved",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-26",
+    "ac": "AC-01",
+    "category": "browser language",
+    "steps": "Activate the ru language button",
+    "expected": "Document language and eight sections match",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-29",
+    "ac": "",
+    "category": "mobile layout",
+    "steps": "Measure scrolling width at 375 CSS pixels for ru",
+    "expected": "Viewport is 375 px with no horizontal overflow",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-32",
+    "ac": "AC-08",
+    "category": "language anchor",
+    "steps": "Switch to ru while on Projects",
+    "expected": "Projects fragment is preserved",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-27",
+    "ac": "AC-01",
+    "category": "browser language",
+    "steps": "Activate the en language button",
+    "expected": "Document language and eight sections match",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-30",
+    "ac": "",
+    "category": "mobile layout",
+    "steps": "Measure scrolling width at 375 CSS pixels for en",
+    "expected": "Viewport is 375 px with no horizontal overflow",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-33",
+    "ac": "AC-08",
+    "category": "language anchor",
+    "steps": "Switch to en while on Projects",
+    "expected": "Projects fragment is preserved",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-34",
+    "ac": "AC-06",
+    "category": "browser navigation",
+    "steps": "Activate each navigation link",
+    "expected": "All six links change the fragment",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-35",
+    "ac": "",
+    "category": "browser stylesheet",
+    "steps": "Read computed introductory accent",
+    "expected": "The pink hero stylesheet is applied",
+    "observed": "true",
+    "result": "PASS"
+  },
+  {
+    "id": "T-36",
+    "ac": "",
+    "category": "error handling",
+    "steps": "Request an invalid page from the preview server",
+    "expected": "A missing page returns 404",
+    "observed": "true",
+    "result": "PASS"
+  }
+]

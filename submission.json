@@ -14,7 +14,8 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Public URLs and launch evidence are pending.",
+    "Public HTTPS deployment and repository publication are pending.",
+    "Independent peer testing and hosted verification are pending.",
     "Teams contact requires access to the course space."
   ]
 }
