@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{description}">
+  <meta name="theme-color" content="#f5f1e7">
+  <title>{title}</title>
+  <link rel="stylesheet" href="{root}style.css">
+  <script src="{root}language.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">{skip}</a>
+  <header class="site-header wrap">
+    <div class="topbar">
+      <a class="name" href="#intro">Erkin Lira</a>
+      <div class="languages" role="group" aria-label="{language_label}">
+        {controls}
+      </div>
+    </div>
+    <nav aria-label="{navigation_label}">
+      {navigation}
+    </nav>
+  </header>
+  <main class="wrap" id="content" tabindex="-1">
+    <div class="opening">{opening}</div>
+    <div class="work">{work}</div>
+  </main>
+  <footer class="wrap closing">{closing}</footer>
+</body>
+</html>

@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
+  "student_id": "24B030036",
+  "full_name": "Erkin Lira",
+  "group": "Tue, 16 - 19",
   "site_url": "https://",
   "repo_url": "https://github.com/",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT (Codex)",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,8 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Public URLs and launch evidence are pending.",
+    "Teams contact requires access to the course space."
+  ]
 }

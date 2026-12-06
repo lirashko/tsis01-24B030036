@@ -1,0 +1,47 @@
+{
+  "en": {
+    "title": "Erkin Lira | Software Development Portfolio",
+    "description": "Education, Unity coursework and future plans of Erkin Lira, a KBTU software development student.",
+    "skip": "Skip to content", "navigation": "Portfolio sections", "languages": "Language",
+    "sections": {
+      "intro": ["Learning by building", "I’m Erkin Lira, a Software Development student at KBTU. This portfolio collects the work I’ve explored in class, from building 2D games to organizing larger Unity scenes."],
+      "education": ["Education", "Kazakh-British Technical University (KBTU) · Software Development", "125 High School"],
+      "subjects": ["Selected coursework", "Software Engineering · Requirements, design, testing and release documentation.", "Computer Architecture · Coursework on how computer systems are organized."],
+      "projects": ["Projects", "Gamble Drop · A Unity 2D coursework project exploring tilemaps, character animation and camera follow.", "Unity scene management · A prototype that loads nearby levels additively and unloads them as the player moves away."],
+      "activities": ["Interests and activities", "I enjoy exploring game design and using Unity prototypes to see how small changes affect the way a game feels."],
+      "plans": ["Future plans", "I want to get better at testing small projects and explaining the design decisions behind them."],
+      "contact": ["Contact", "For questions about this coursework, contact Erkin Lira through the course’s Microsoft Teams space.", "Open Microsoft Teams"],
+      "privacy": ["Privacy", "This portfolio does not ask visitors to create an account or enter personal information. It uses no analytics or tracking scripts. The hosting provider may keep its own access logs."]
+    }
+  },
+  "kk": {
+    "title": "Erkin Lira | Бағдарламалық жасақтама әзірлеу портфолиосы",
+    "description": "ҚБТУ студенті Erkin Lira-ның білімі, Unity жобалары және болашақ жоспарлары.",
+    "skip": "Негізгі мазмұнға өту", "navigation": "Портфолио бөлімдері", "languages": "Тіл",
+    "sections": {
+      "intro": ["Жоба жасап үйрену", "Менің атым Erkin Lira. ҚБТУ-да бағдарламалық жасақтама әзірлеу мамандығында оқимын. Бұл портфолиода 2D ойын жасаудан бастап, Unity-дегі ірі сахналарды ұйымдастыруға дейінгі оқу жұмыстарымды жинадым."],
+      "education": ["Білім", "Қазақстан-Британ техникалық университеті (ҚБТУ) · Бағдарламалық жасақтама әзірлеу", "№125 орта мектеп"],
+      "subjects": ["Оқу пәндері", "Бағдарламалық инженерия · Талаптарды анықтау, жобалау, тестілеу және шығарылым құжаттамасы.", "Компьютер архитектурасы · Компьютерлік жүйелердің құрылымы туралы оқу жұмыстары."],
+      "projects": ["Жобалар", "Gamble Drop · Тайл карталарын, кейіпкер анимациясын және камераның кейіпкерге ілесуін зерттейтін Unity 2D оқу жобасы.", "Unity сахналарын басқару · Ойыншы жақындағанда көршілес деңгейлерді қосымша жүктеп, алыстағанда жадтан шығаратын прототип."],
+      "activities": ["Қызығушылықтар", "Ойын дизайнына қызығамын. Шағын өзгерістердің ойынға қалай әсер ететінін Unity прототиптері арқылы байқап көремін."],
+      "plans": ["Болашақ жоспарлар", "Шағын жобаларды тестілеуді және жобалау шешімдерімді түсіндіруді жақсартқым келеді."],
+      "contact": ["Байланыс", "Оқу жұмысы бойынша сұрақтарыңыз болса, Erkin Lira-ға пәннің Microsoft Teams кеңістігі арқылы хабарласыңыз.", "Microsoft Teams-ті ашу"],
+      "privacy": ["Құпиялық", "Портфолио келушілерден тіркелуді немесе жеке деректерді енгізуді сұрамайды. Мұнда аналитика мен бақылау скрипттері қолданылмайды. Хостинг қызметі кіру журналдарын жүргізуі мүмкін."]
+    }
+  },
+  "ru": {
+    "title": "Erkin Lira | Портфолио по разработке ПО",
+    "description": "Образование, проекты в Unity и планы студента КБТУ Erkin Lira.",
+    "skip": "К основному содержанию", "navigation": "Разделы портфолио", "languages": "Язык",
+    "sections": {
+      "intro": ["Учусь на проектах", "Меня зовут Erkin Lira. Я учусь в КБТУ по направлению «Разработка программного обеспечения». Здесь я собрал учебные работы от создания 2D-игр до организации больших сцен в Unity."],
+      "education": ["Образование", "Казахстанско-Британский технический университет (КБТУ) · Разработка программного обеспечения", "Средняя школа №125"],
+      "subjects": ["Учебные дисциплины", "Программная инженерия · Требования, проектирование, тестирование и документация релизов.", "Архитектура компьютеров · Учебные работы об устройстве компьютерных систем."],
+      "projects": ["Проекты", "Gamble Drop · Учебный проект на Unity 2D с тайловыми картами, анимацией персонажа и камерой, которая следует за ним.", "Управление сценами в Unity · Прототип подгружает соседние уровни по мере приближения игрока и выгружает их, когда он удаляется."],
+      "activities": ["Интересы и занятия", "Я интересуюсь игровым дизайном и проверяю на прототипах в Unity, как небольшие изменения влияют на ощущения от игры."],
+      "plans": ["Планы", "Хочу лучше тестировать небольшие проекты и яснее объяснять свои проектные решения."],
+      "contact": ["Связь", "С вопросами по этой учебной работе обращайтесь к Erkin Lira через пространство курса в Microsoft Teams.", "Открыть Microsoft Teams"],
+      "privacy": ["Конфиденциальность", "Портфолио не просит посетителей регистрироваться или вводить личные данные. Здесь нет аналитики и скриптов отслеживания. Хостинг-провайдер может вести собственные журналы доступа."]
+    }
+  }
+}
