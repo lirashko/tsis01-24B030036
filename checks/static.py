@@ -79,7 +79,7 @@ if test_path.exists():
         browser_checks = [row for row in list(csv.reader(previous))[1:]
                           if "docs/evidence/browser-results.json" in row]
 with test_path.open("w", encoding="utf-8", newline="") as output:
-    writer = csv.writer(output)
+    writer = csv.writer(output, lineterminator="\n")
     writer.writerow(("test_id", "ac_id", "category", "steps", "expected", "actual",
                      "result", "date", "evidence", "fix"))
     writer.writerows(results)
