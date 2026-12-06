@@ -1,12 +1,3 @@
 # Supervision checkpoints
 
-## 01 Requirements
-
-## 02 Design
-
-## 03 Prototype
-
-## 04 Quality
-
-## 05 Launch
-
+No teacher supervision records were supplied for this draft. Record the actual date, feedback and resulting change for each checkpoint when available.

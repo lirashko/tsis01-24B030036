@@ -1,17 +1,12 @@
-# TSIS #01 personal website
+# Erkin Lira’s portfolio
 
-## Student
+A static portfolio for the Software Engineering TSIS #01 assignment. It presents education, selected coursework and Unity projects in English, Kazakh and Russian.
 
-## Links
+Run `python3 build/site.py` after editing translations in `build/content.json` or the template in `build/page.html`. To preview, run `python3 -m http.server 8000 --directory src` and open the local server. Upload the contents of `src/` to the InfinityFree document root for public release.
 
-## Scope
+- `src/` contains the deployable pages, stylesheet and language switch enhancement.
+- `build/` contains the translation data and page generator.
+- `docs/` contains requirements, design, traceability and evidence.
+- `ai/` and `submission/` follow the course template. The release package is pending.
 
-## How to run
-
-## Repository map
-
-
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
-
-> In submission.json, `group` must be exactly one of: `Tue, 13 - 16`, `Tue, 16 - 19`, `Thu, 14 - 17`.
+Public URLs, external user testing, teacher checkpoints and launch evidence must be recorded from actual events.
